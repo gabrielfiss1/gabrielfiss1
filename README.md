@@ -20,9 +20,8 @@
 </div>
 <div align="left" style="display: inline_block">
 <img align="center" width=12% bottom=50px  src="https://learn.microsoft.com/pt-br/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg">
+<img align="center" width=11% bottom=50px  src="https://learn.microsoft.com/en-us/media/learn/certification/badges/github-copilot.svg">
 <!-- <img align="center" width=12% bottom=50px  src="https://learn.microsoft.com/en-us/media/learn/certification/badges/github-copilot.svg"> -->
-</div>
-
 
 <div align="left">
  
